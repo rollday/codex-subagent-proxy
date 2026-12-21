@@ -1,6 +1,7 @@
 {
   "name": "codex-subagent-proxy",
   "version": "0.1.0",
+  "license": "SEE LICENSE IN LICENSE",
   "private": true,
   "type": "module",
   "description": "Local Responses-API proxy that restores Codex MultiAgentV2 subagent payloads for non-OpenAI providers.",
